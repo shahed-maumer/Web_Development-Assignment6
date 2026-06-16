@@ -1,0 +1,99 @@
+/* ===== CSS VARIABLES ===== */
+:root {
+    --main-color: #4a90e2;
+    --bg-color: #f4f4f4;
+    --text-color: #333;
+}
+
+/* ===== GENERAL STYLE ===== */
+body {
+    margin: 0;
+    font-family: Arial;
+    background-color: var(--bg-color);
+    color: var(--text-color);
+}
+
+/* ===== HERO SECTION (Animation) ===== */
+.hero {
+    text-align: center;
+    padding: 80px 20px;
+    background-color: white;
+    animation: fadeIn 2s ease-in-out;
+}
+
+/* Animation */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(-30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.hero h1 {
+    color: var(--main-color);
+}
+
+/* Button (Transition + Transform) */
+button {
+    padding: 10px 20px;
+    border: none;
+    background-color: var(--main-color);
+    color: white;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+/* Hover effect */
+button:hover {
+    transform: scale(1.1);
+    background-color: darkblue;
+}
+
+/* ===== PORTFOLIO GRID ===== */
+.portfolio {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 40px;
+}
+
+/* Cards */
+.card {
+    background-color: white;
+    padding: 20px;
+    width: 150px;
+    text-align: center;
+    border-radius: 10px;
+
+    /* Transition */
+    transition: all 0.3s ease;
+}
+
+/* Hover Animation */
+.card:hover {
+    transform: translateY(-10px) scale(1.05);
+    background-color: var(--main-color);
+    color: white;
+}
+
+/* Optional floating animation */
+.card {
+    animation: float 3s infinite ease-in-out;
+}
+
+/* Keyframes animation */
+@keyframes float {
+    0% {
+        transform: translateY(0px);
+    }
+    50% {
+        transform: translateY(-8px);
+    }
+    100% {
+        transform: translateY(0px);
+    }
+}
